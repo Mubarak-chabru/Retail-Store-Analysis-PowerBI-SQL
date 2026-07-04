@@ -97,6 +97,8 @@ Measures operational and employee performance across stores.
 *  Operational Performance Analysis
 *  Data Visualization
 *  Project Screenshots
+**Data Model**
+<img width="1477" height="772" alt="Model View of Power BI" src="https://github.com/user-attachments/assets/d76f4255-6658-4f9d-a3ea-6c732e299dea" />
 
 **1. Executive Dashboard**
 <img width="1422" height="800" alt="image" src="https://github.com/user-attachments/assets/e4e5e686-e122-4c97-8fa3-cd9a8821e026" />
