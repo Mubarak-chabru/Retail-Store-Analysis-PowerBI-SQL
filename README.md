@@ -97,19 +97,20 @@ Measures operational and employee performance across stores.
 *  Operational Performance Analysis
 *  Data Visualization
 *  Project Screenshots
-**Data Model**
+
+**1. Data Model**
 <img width="1477" height="772" alt="Model View of Power BI" src="https://github.com/user-attachments/assets/d76f4255-6658-4f9d-a3ea-6c732e299dea" />
 
-**1. Executive Dashboard**
+**2. Executive Dashboard**
 <img width="1422" height="800" alt="image" src="https://github.com/user-attachments/assets/e4e5e686-e122-4c97-8fa3-cd9a8821e026" />
 
-**2. Customer Analysis**
+**3. Customer Analysis**
 <img width="1422" height="797" alt="image" src="https://github.com/user-attachments/assets/adda91fa-96d0-4f4c-9fbb-880d222e0685" />
 
-**3. Product & Category Analysis**
+**4. Product & Category Analysis**
 <img width="1416" height="800" alt="image" src="https://github.com/user-attachments/assets/a829ce32-582f-4278-9a8e-1e1dd5bc0bc1" />
 
-**4. Stores & Staff Performance**
+**5. Stores & Staff Performance**
 <img width="1427" height="785" alt="image" src="https://github.com/user-attachments/assets/9f45bf0d-9d47-4729-9581-4e7ad807b943" />
 
 Author
